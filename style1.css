@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f1edf0b2;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    background-color: rgb(51, 61, 118);
+    color: white;
+    padding: 30px 20px;
+}
+nav{
+    gap: 10px;
+}
+nav a{
+    background-color: aliceblue;
+    border-radius: 5px;
+    box-shadow: greenyellow;
+    padding: 6p 4px;
+}
+.top_header{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.logo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+nav{
+    font-size: 16px;
+}
+.section{
+    max-width: 800px;
+    width: 100%;
+    margin: 30px auto;
+    background-color:rgb(129, 178, 226);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgb(151, 61, 241);
+    text-align: center;
+}
+.section h2{
+    color: aliceblue;
+}
+.Section_second{
+    max-width: 800px;
+    width: 100%;
+    background-color: rgb(244, 151, 84);
+    margin-bottom: 20px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    box-shadow:0 0 15px rgb(189, 6, 189);
+}
+.Section_second h2{
+    text-align: center;
+    color: white;
+}
+.gallary{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px; 
+    padding: 10px;
+}
+.gallary img{
+    height: 160px;
+    width: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(247, 247, 245);
+}
+footer{
+    text-align: center;
+    color: white;
+    background-color: rgb(51, 61, 118);
+    padding: 12px 20px;
+}
+footer h2{
+    color: white;
+    margin: 8px 5px;
+    font-size: 18px;
+}
+.icon a{
+    margin: 0   10px;
+    color: rgb(0, 255, 13);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
